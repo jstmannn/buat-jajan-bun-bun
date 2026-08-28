@@ -1,7 +1,6 @@
 // ====== EDIT DI SINI: isi catatan cintamu ======
-const NOTE_TEXT = `Setiap kali aku melihat foto ini, aku teringat betapa beruntungnya aku memilikimu.
-Terima kasih sudah selalu ada, di hari biasa maupun di hari istimewa.
-Ini kado kecil, tapi rasa sayangku untukmu jauh lebih besar dari apapun.`;
+const NOTE_TEXT = `Ini cuma sedikit buat jajan, jangan dilihat dari nominalnya yaa sayang. Anggap aja sebagai bentuk kecil dari rasa sayangku buat kamu.
+Semoga bisa bikin kamu senang dan jangan lupa jajan yang enak. 🤍`;
 // ================================================
 
 document.addEventListener('DOMContentLoaded', () => {
